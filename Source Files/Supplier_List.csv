@@ -1,0 +1,15 @@
+﻿Supplier_ID,Supplier_Name,Category,Delivery_or_Service_Frequency,Payment_Terms
+SUP001,FreshFields Produce,Fresh produce,Weekly,14 days
+SUP002,PrimeCut Butchers,Meat & poultry,Twice weekly,14 days
+SUP003,OceanGate Seafood,Fish & seafood,Twice weekly,7 days
+SUP004,DairyVale Foods,Dairy & eggs,Weekly,14 days
+SUP005,PantryPro Wholesale,Dry goods & oils,Weekly,30 days
+SUP006,BeverageHub,Soft drinks & beverages,Weekly,30 days
+SUP007,CleanWorks Commercial,Cleaning & hygiene,Monthly,30 days
+SUP008,PackRight Supplies,Packaging & disposables,Monthly,30 days
+SUP009,KitchenCare Services,Equipment servicing,As required,14 days
+SUP010,EcoGrease Maintenance,Grease trap services,Quarterly,14 days
+SUP011,RapidFlow Plumbing,Plumbing & drainage,As required,14 days
+SUP012,SafeSite Compliance,Fire & safety checks,Annual,30 days
+SUP013,CityWaste Collections,Waste collection,Monthly,30 days
+SUP014,PestShield Control,Pest control,Monthly,14 days

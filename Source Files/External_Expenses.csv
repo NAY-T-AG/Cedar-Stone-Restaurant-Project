@@ -1,0 +1,46 @@
+﻿Expense_ID,Invoice_Date,Supplier_Name,Expense_Category,Description,Net_Amount_GBP,Payment_Status,Due_Date,Month
+EXT-0001,9/6/2026,SafeSite Compliance,Fire safety inspection,Fire equipment inspection and servicing,130.35,Paid,9/20/2026,Sep-26
+EXT-0002,9/4/2026,PestShield Control,Pest control,Routine pest prevention visit,107.75,Paid,10/4/2026,Sep-26
+EXT-0003,9/21/2026,CityWaste Collections,Waste collection,Commercial waste and recycling,159.7,Paid,10/21/2026,Sep-26
+EXT-0004,10/19/2026,SafeSite Compliance,Fire safety inspection,Fire equipment inspection and servicing,147.84,Paid,11/18/2026,Oct-26
+EXT-0005,9/2/2026,FixRight Property Services,General building maintenance,Minor repairs and maintenance,105.63,Paid,9/16/2026,Sep-26
+EXT-0006,10/12/2026,RapidFlow Plumbing,Plumbing repair,"Call-out, parts and labour",547.18,Pending,10/26/2026,Oct-26
+EXT-0007,10/19/2026,EcoGrease Maintenance,Grease trap maintenance,Quarterly service and waste removal,450.93,Paid,11/2/2026,Oct-26
+EXT-0008,10/10/2026,KitchenCare Services,Kitchen equipment repair,"Oven, fridge or dishwasher repair",277.44,Paid,10/24/2026,Oct-26
+EXT-0009,10/7/2026,BrightSpark Electrical,Electrical maintenance,"Lighting, sockets and safety checks",316.71,Paid,11/6/2026,Oct-26
+EXT-0010,9/11/2026,FreshFold Commercial,Laundry & linen service,"Aprons, cloths and linen",126.62,Pending,9/25/2026,Sep-26
+EXT-0011,10/20/2026,KitchenCare Services,Kitchen equipment repair,"Oven, fridge or dishwasher repair",756.72,Paid,11/3/2026,Oct-26
+EXT-0012,10/30/2026,PestShield Control,Pest control,Routine pest prevention visit,119.55,Paid,11/29/2026,Oct-26
+EXT-0013,10/31/2026,BrightSpark Electrical,Electrical maintenance,"Lighting, sockets and safety checks",168.88,Pending,11/14/2026,Oct-26
+EXT-0014,9/7/2026,PestShield Control,Pest control,Routine pest prevention visit,136.02,Pending,9/21/2026,Sep-26
+EXT-0015,10/21/2026,FreshFold Commercial,Laundry & linen service,"Aprons, cloths and linen",141.52,Paid,11/20/2026,Oct-26
+EXT-0016,10/13/2026,CityWaste Collections,Waste collection,Commercial waste and recycling,100.86,Pending,11/12/2026,Oct-26
+EXT-0017,9/1/2026,SafeSite Compliance,Fire safety inspection,Fire equipment inspection and servicing,233.35,Paid,10/1/2026,Sep-26
+EXT-0018,9/24/2026,AirFlow Hygiene,Extractor / ventilation cleaning,Canopy and extraction cleaning,403.9,Paid,10/8/2026,Sep-26
+EXT-0019,10/17/2026,FixRight Property Services,General building maintenance,Minor repairs and maintenance,379.64,Paid,11/16/2026,Oct-26
+EXT-0020,9/30/2026,SafeSite Compliance,Fire safety inspection,Fire equipment inspection and servicing,233.86,Pending,10/30/2026,Sep-26
+EXT-0021,9/21/2026,BrightSpark Electrical,Electrical maintenance,"Lighting, sockets and safety checks",455.68,Paid,10/21/2026,Sep-26
+EXT-0022,10/27/2026,AirFlow Hygiene,Extractor / ventilation cleaning,Canopy and extraction cleaning,283.4,Paid,11/26/2026,Oct-26
+EXT-0023,9/22/2026,EcoGrease Maintenance,Grease trap maintenance,Quarterly service and waste removal,368.98,Paid,10/6/2026,Sep-26
+EXT-0024,10/2/2026,BrightSpark Electrical,Electrical maintenance,"Lighting, sockets and safety checks",274.83,Paid,11/1/2026,Oct-26
+EXT-0025,9/18/2026,FreshFold Commercial,Laundry & linen service,"Aprons, cloths and linen",134.6,Paid,10/2/2026,Sep-26
+EXT-0026,10/4/2026,BrightSpark Electrical,Electrical maintenance,"Lighting, sockets and safety checks",172.53,Pending,11/3/2026,Oct-26
+EXT-0027,10/2/2026,FixRight Property Services,General building maintenance,Minor repairs and maintenance,317.45,Pending,11/1/2026,Oct-26
+EXT-0028,10/12/2026,AirFlow Hygiene,Extractor / ventilation cleaning,Canopy and extraction cleaning,336.53,Paid,10/26/2026,Oct-26
+EXT-0029,9/19/2026,BrightSpark Electrical,Electrical maintenance,"Lighting, sockets and safety checks",293.67,Paid,10/19/2026,Sep-26
+EXT-0030,10/13/2026,FreshFold Commercial,Laundry & linen service,"Aprons, cloths and linen",106.37,Pending,11/12/2026,Oct-26
+EXT-0031,9/28/2026,FixRight Property Services,General building maintenance,Minor repairs and maintenance,189.24,Pending,10/28/2026,Sep-26
+EXT-0032,9/18/2026,PestShield Control,Pest control,Routine pest prevention visit,100.08,Paid,10/2/2026,Sep-26
+EXT-0033,9/21/2026,RapidFlow Plumbing,Plumbing repair,"Call-out, parts and labour",529.15,Pending,10/5/2026,Sep-26
+EXT-0034,9/13/2026,BrightSpark Electrical,Electrical maintenance,"Lighting, sockets and safety checks",420.67,Paid,10/13/2026,Sep-26
+EXT-0035,9/7/2026,BrightSpark Electrical,Electrical maintenance,"Lighting, sockets and safety checks",252.57,Paid,9/21/2026,Sep-26
+EXT-0036,9/20/2026,EcoGrease Maintenance,Grease trap maintenance,Quarterly service and waste removal,407.44,Paid,10/20/2026,Sep-26
+EXT-0037,9/3/2026,EcoGrease Maintenance,Grease trap maintenance,Quarterly service and waste removal,379.6,Pending,9/17/2026,Sep-26
+EXT-0038,10/11/2026,AirFlow Hygiene,Extractor / ventilation cleaning,Canopy and extraction cleaning,246.67,Paid,11/10/2026,Oct-26
+EXT-0039,10/1/2026,AirFlow Hygiene,Extractor / ventilation cleaning,Canopy and extraction cleaning,334.52,Paid,10/15/2026,Oct-26
+EXT-0040,9/17/2026,AirFlow Hygiene,Extractor / ventilation cleaning,Canopy and extraction cleaning,249.66,Paid,10/17/2026,Sep-26
+EXT-0041,10/2/2026,RapidFlow Plumbing,Plumbing repair,"Call-out, parts and labour",451.2,Pending,10/16/2026,Oct-26
+EXT-0042,9/10/2026,KitchenCare Services,Kitchen equipment repair,"Oven, fridge or dishwasher repair",655.35,Paid,9/24/2026,Sep-26
+EXT-0043,9/16/2026,RapidFlow Plumbing,Plumbing repair,"Call-out, parts and labour",442.29,Paid,9/30/2026,Sep-26
+EXT-0044,10/20/2026,FixRight Property Services,General building maintenance,Minor repairs and maintenance,204.11,Paid,11/19/2026,Oct-26
+EXT-0045,10/26/2026,FreshFold Commercial,Laundry & linen service,"Aprons, cloths and linen",159.15,Paid,11/9/2026,Oct-26

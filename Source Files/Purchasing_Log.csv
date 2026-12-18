@@ -1,0 +1,111 @@
+﻿Invoice_ID,Invoice_Date,Supplier_ID,Item_or_Description,Quantity,Unit_Cost_GBP,Payment_Status,Due_Date
+PO-0001,10/11/2026,SUP002,Chicken breast,1.7,70.13,Paid,10/18/2026
+PO-0002,10/18/2026,SUP002,Chicken breast,6.2,104.07,Paid,11/17/2026
+PO-0003,9/28/2026,SUP001,Mixed vegetables & herbs,1.7,53.75,Pending,10/28/2026
+PO-0004,9/2/2026,SUP006,Soft drinks & juices,2.9,51,Pending,9/16/2026
+PO-0005,9/15/2026,SUP005,Cooking oil & sauces,5.6,66.04,Paid,9/22/2026
+PO-0006,10/15/2026,SUP005,"Rice, noodles & flour",3.9,43.55,Paid,10/22/2026
+PO-0007,9/6/2026,SUP005,"Rice, noodles & flour",2.2,81.61,Pending,9/20/2026
+PO-0008,10/22/2026,SUP001,Mixed vegetables & herbs,6.6,66.45,Paid,10/29/2026
+PO-0009,10/6/2026,SUP004,Cheese & cream,7.3,54.74,Paid,11/5/2026
+PO-0010,9/13/2026,SUP002,Chicken breast,1.8,67.53,Paid,9/20/2026
+PO-0011,10/25/2026,SUP003,Salmon portions,7.6,87.81,Paid,11/24/2026
+PO-0012,10/24/2026,SUP004,Eggs & milk,2.6,31.24,Pending,11/7/2026
+PO-0013,10/15/2026,SUP008,Takeaway packaging,6,44.37,Paid,11/14/2026
+PO-0014,10/17/2026,SUP003,Salmon portions,2.6,87.77,Pending,11/16/2026
+PO-0015,10/6/2026,SUP003,Salmon portions,6.3,115.57,Paid,10/13/2026
+PO-0016,10/23/2026,SUP001,Mixed vegetables & herbs,7.1,61.05,Paid,10/30/2026
+PO-0017,10/29/2026,SUP007,Cleaning chemicals,7.6,29.64,Pending,11/12/2026
+PO-0018,9/26/2026,SUP008,Takeaway packaging,4.7,30.6,Paid,10/26/2026
+PO-0019,10/6/2026,SUP006,Soft drinks & juices,3.3,48.38,Pending,10/20/2026
+PO-0020,9/24/2026,SUP003,Salmon portions,8.5,73.3,Paid,10/1/2026
+PO-0021,10/19/2026,SUP001,Mixed vegetables & herbs,7.5,51.11,Paid,11/18/2026
+PO-0022,9/28/2026,SUP007,Cleaning chemicals,1.9,32.12,Paid,10/28/2026
+PO-0023,9/17/2026,SUP006,Soft drinks & juices,7.5,25.46,Pending,9/24/2026
+PO-0024,10/14/2026,SUP006,Soft drinks & juices,6.8,55.74,Paid,10/21/2026
+PO-0025,9/19/2026,SUP005,"Rice, noodles & flour",2.6,35.18,Pending,10/19/2026
+PO-0026,9/17/2026,SUP006,Soft drinks & juices,6.8,45.31,Paid,10/17/2026
+PO-0027,9/20/2026,SUP008,Takeaway packaging,5.1,27.96,Paid,9/27/2026
+PO-0028,10/5/2026,SUP006,Soft drinks & juices,7.9,48.96,Paid,10/12/2026
+PO-0029,9/8/2026,SUP004,Eggs & milk,7.7,43.62,Paid,9/15/2026
+PO-0030,9/4/2026,SUP003,Salmon portions,7.6,121.82,Paid,10/4/2026
+PO-0031,10/2/2026,SUP002,Chicken breast,8.3,84.3,Paid,10/9/2026
+PO-0032,10/13/2026,SUP005,Cooking oil & sauces,8.1,35.76,Pending,11/12/2026
+PO-0033,9/28/2026,SUP003,Salmon portions,8,110.32,Pending,10/5/2026
+PO-0034,10/16/2026,SUP004,Cheese & cream,4.3,56.87,Paid,10/30/2026
+PO-0035,10/28/2026,SUP006,Soft drinks & juices,4.7,34.92,Paid,11/11/2026
+PO-0036,9/2/2026,SUP007,Cleaning chemicals,5.4,39.77,Paid,9/9/2026
+PO-0037,10/16/2026,SUP008,Takeaway packaging,1.9,22.7,Paid,10/30/2026
+PO-0038,9/5/2026,SUP006,Soft drinks & juices,3.2,51.76,Paid,10/5/2026
+PO-0039,9/9/2026,SUP007,Cleaning chemicals,5.5,26.99,Paid,9/23/2026
+PO-0040,9/13/2026,SUP002,Chicken breast,2.2,78.71,Paid,9/27/2026
+PO-0041,9/30/2026,SUP001,Mixed vegetables & herbs,6.2,84.37,Paid,10/7/2026
+PO-0042,9/26/2026,SUP004,Eggs & milk,7.1,24.84,Paid,10/3/2026
+PO-0043,10/5/2026,SUP005,Cooking oil & sauces,2.5,36.62,Paid,10/12/2026
+PO-0044,10/26/2026,SUP002,Chicken breast,4.6,102.37,Pending,11/2/2026
+PO-0045,9/4/2026,SUP008,Takeaway packaging,8.5,53.44,Paid,9/11/2026
+PO-0046,9/11/2026,SUP005,"Rice, noodles & flour",4.9,46.76,Paid,9/18/2026
+PO-0047,9/11/2026,SUP005,"Rice, noodles & flour",1.5,56.47,Paid,9/25/2026
+PO-0048,9/28/2026,SUP006,Soft drinks & juices,6.1,44.47,Paid,10/12/2026
+PO-0049,9/14/2026,SUP001,Mixed vegetables & herbs,5.6,66.69,Pending,9/28/2026
+PO-0050,9/4/2026,SUP001,Mixed vegetables & herbs,5.6,65.11,Pending,9/11/2026
+PO-0051,9/4/2026,SUP006,Soft drinks & juices,2.1,32.43,Pending,9/11/2026
+PO-0052,10/14/2026,SUP003,Salmon portions,4.3,121.5,Pending,10/21/2026
+PO-0053,10/8/2026,SUP007,Cleaning chemicals,1.8,21.03,Pending,11/7/2026
+PO-0054,10/7/2026,SUP006,Soft drinks & juices,3.7,35.43,Pending,11/6/2026
+PO-0055,9/21/2026,SUP003,Salmon portions,3.4,72.85,Pending,10/5/2026
+PO-0056,9/30/2026,SUP004,Eggs & milk,8,46.33,Paid,10/14/2026
+PO-0057,10/10/2026,SUP007,Cleaning chemicals,8.5,20.71,Paid,11/9/2026
+PO-0058,9/17/2026,SUP002,Beef cuts,8,137.26,Paid,10/1/2026
+PO-0059,9/19/2026,SUP002,Beef cuts,4.6,115.31,Paid,10/19/2026
+PO-0060,10/22/2026,SUP008,Takeaway packaging,5.2,46.71,Pending,11/5/2026
+PO-0061,10/30/2026,SUP008,Takeaway packaging,2.2,55.13,Paid,11/6/2026
+PO-0062,10/27/2026,SUP002,Chicken breast,6.7,63.55,Paid,11/26/2026
+PO-0063,9/14/2026,SUP004,Eggs & milk,2.9,38.49,Paid,10/14/2026
+PO-0064,10/2/2026,SUP004,Cheese & cream,7.8,63.84,Paid,11/1/2026
+PO-0065,9/28/2026,SUP004,Cheese & cream,1.8,43.34,Paid,10/28/2026
+PO-0066,9/17/2026,SUP002,Beef cuts,6.7,115.86,Paid,10/17/2026
+PO-0067,9/1/2026,SUP002,Chicken breast,2,103.57,Paid,10/1/2026
+PO-0068,9/3/2026,SUP004,Eggs & milk,5.6,25.85,Paid,9/10/2026
+PO-0069,9/20/2026,SUP004,Eggs & milk,7.8,42.7,Paid,10/4/2026
+PO-0070,9/14/2026,SUP008,Takeaway packaging,3.2,24.11,Pending,9/28/2026
+PO-0071,10/10/2026,SUP002,Beef cuts,8,95.39,Paid,10/17/2026
+PO-0072,10/27/2026,SUP005,"Rice, noodles & flour",1.7,75.51,Paid,11/10/2026
+PO-0073,10/22/2026,SUP008,Takeaway packaging,7.5,52.43,Paid,10/29/2026
+PO-0074,10/21/2026,SUP002,Chicken breast,4.2,57.13,Paid,10/28/2026
+PO-0075,9/13/2026,SUP005,Cooking oil & sauces,3.9,66.57,Paid,9/20/2026
+PO-0076,9/2/2026,SUP008,Takeaway packaging,2.9,33.13,Paid,9/16/2026
+PO-0077,9/23/2026,SUP008,Takeaway packaging,5.1,47.18,Pending,10/7/2026
+PO-0078,10/31/2026,SUP001,Mixed vegetables & herbs,2.3,83.82,Paid,11/30/2026
+PO-0079,9/17/2026,SUP001,Mixed vegetables & herbs,2.3,62.38,Pending,10/1/2026
+PO-0080,9/28/2026,SUP007,Cleaning chemicals,8.4,22.28,Pending,10/5/2026
+PO-0081,9/17/2026,SUP001,Mixed vegetables & herbs,6.5,45.07,Pending,10/17/2026
+PO-0082,10/17/2026,SUP008,Takeaway packaging,2.9,37.25,Pending,10/31/2026
+PO-0083,10/10/2026,SUP004,Eggs & milk,6.1,25.24,Paid,11/9/2026
+PO-0084,9/20/2026,SUP008,Takeaway packaging,4.4,36.1,Paid,10/20/2026
+PO-0085,9/9/2026,SUP003,Salmon portions,4.4,121.42,Pending,10/9/2026
+PO-0086,10/28/2026,SUP002,Beef cuts,5.8,99.56,Pending,11/4/2026
+PO-0087,9/20/2026,SUP004,Cheese & cream,3,61.43,Pending,10/20/2026
+PO-0088,9/21/2026,SUP005,Cooking oil & sauces,4.6,59.75,Pending,10/5/2026
+PO-0089,10/21/2026,SUP002,Beef cuts,6.1,98.45,Pending,11/20/2026
+PO-0090,10/10/2026,SUP004,Eggs & milk,2.2,46.75,Paid,11/9/2026
+PO-0091,9/20/2026,SUP003,Salmon portions,7.1,73.84,Paid,9/27/2026
+PO-0092,10/1/2026,SUP007,Cleaning chemicals,7.4,20.69,Paid,10/31/2026
+PO-0093,10/7/2026,SUP003,Salmon portions,6.5,88.04,Paid,10/14/2026
+PO-0094,9/10/2026,SUP008,Takeaway packaging,6.3,55.71,Paid,9/24/2026
+PO-0095,9/15/2026,SUP002,Beef cuts,7.1,125.23,Paid,9/22/2026
+PO-0096,10/6/2026,SUP003,Salmon portions,7.9,72.28,Paid,10/20/2026
+PO-0097,10/13/2026,SUP006,Soft drinks & juices,8.4,48.82,Paid,11/12/2026
+PO-0098,10/23/2026,SUP006,Soft drinks & juices,4.5,61.27,Paid,10/30/2026
+PO-0099,10/18/2026,SUP005,Cooking oil & sauces,4.7,63.33,Pending,11/1/2026
+PO-0100,10/20/2026,SUP006,Soft drinks & juices,4.9,34.57,Paid,10/27/2026
+PO-0101,10/16/2026,SUP004,Cheese & cream,3.1,43.43,Pending,10/23/2026
+PO-0102,9/9/2026,SUP002,Beef cuts,3.1,125.11,Pending,9/16/2026
+PO-0103,9/5/2026,SUP005,"Rice, noodles & flour",4.4,64.84,Paid,9/12/2026
+PO-0104,9/14/2026,SUP005,"Rice, noodles & flour",4.2,77.34,Pending,9/21/2026
+PO-0105,10/25/2026,SUP007,Cleaning chemicals,4.2,18.22,Paid,11/8/2026
+PO-0106,10/19/2026,SUP005,"Rice, noodles & flour",7.5,87.44,Paid,11/18/2026
+PO-0107,10/18/2026,SUP006,Soft drinks & juices,7.1,60.91,Paid,10/25/2026
+PO-0108,9/18/2026,SUP005,"Rice, noodles & flour",4.9,56.39,Pending,10/18/2026
+PO-0109,10/22/2026,SUP005,"Rice, noodles & flour",6.6,81.23,Paid,11/21/2026
+PO-0110,10/5/2026,SUP001,Mixed vegetables & herbs,7.8,68.68,Pending,10/12/2026

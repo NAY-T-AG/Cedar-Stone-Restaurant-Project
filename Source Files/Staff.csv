@@ -1,0 +1,15 @@
+﻿Staff_ID,Staff_Name,Role,Team,Hourly_Rate
+ST001,Amelia Cole,FOH Supervisor,Front of House,15.5
+ST002,Daniel Brooks,FOH Supervisor,Front of House,15
+ST003,Sophie Blake,Senior FOH Team Member,Front of House,13.75
+ST004,Leo Martin,FOH Team Member,Front of House,12.75
+ST005,Ruby Chen,FOH Team Member,Front of House,12.75
+ST006,Ethan Clarke,FOH Team Member,Front of House,12.75
+ST007,Maya Singh,FOH Team Member,Front of House,12.75
+ST008,Noah Ellis,FOH Team Member,Front of House,12.75
+ST009,Oliver Grant,Head Chef,Back of House,19.5
+ST010,Isla Morgan,Sous Chef,Back of House,17
+ST011,Jack Turner,Chef de Partie,Back of House,15
+ST012,Mia Foster,Line Cook,Back of House,13.5
+ST013,Leo Bennett,Kitchen Porter,Back of House,12.5
+ST014,Ava Hughes,Kitchen Porter,Back of House,12.5
