@@ -1,13 +1,13 @@
 ---- Revenue ----
 
-select DATENAME(MONTH,Date) as Month, sum(Card_Sales_Till_GBP + Card_Machine_Report_GBP + Cash_Sales_GBP +
+select DATENAME(MONTH,Date) as Month, sum(Card_Machine_Report_GBP + Cash_Sales_GBP +
 Deliveroo_Sales_GBP + Uber_Eats_Sales_GBP + Just_Eat_Sales_GBP) as Revenue
 from cedar.dbo.daily_sales group by DATENAME(MONTH,Date), month(date) order by month(date) asc
 
 
 ---- Gross Profit ----
 
-with NetRevenue as (select DATENAME(MONTH,Date) as Month, sum(Card_Sales_Till_GBP + Card_Machine_Report_GBP + Cash_Sales_GBP +
+with NetRevenue as (select DATENAME(MONTH,Date) as Month, sum(Card_Machine_Report_GBP + Cash_Sales_GBP +
 Deliveroo_Sales_GBP + Uber_Eats_Sales_GBP + Just_Eat_Sales_GBP) as Revenue
 from cedar.dbo.daily_sales group by DATENAME(MONTH,Date))
 ,
@@ -22,7 +22,7 @@ on A.Month = B.Month
 
 ---- Net Profit ----
 
-with NetRevenue as (select DATENAME(MONTH,Date) as Month, sum(Card_Sales_Till_GBP + Card_Machine_Report_GBP + Cash_Sales_GBP +
+with NetRevenue as (select DATENAME(MONTH,Date) as Month, sum(Card_Machine_Report_GBP + Cash_Sales_GBP +
 Deliveroo_Sales_GBP + Uber_Eats_Sales_GBP + Just_Eat_Sales_GBP) as Revenue
 from cedar.dbo.daily_sales group by DATENAME(MONTH,Date))
 ,
